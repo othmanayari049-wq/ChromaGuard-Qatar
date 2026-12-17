@@ -86,3 +86,21 @@ redistributed in this repository.
 ### Competition
 
 https://challenge.aiscia.com/microscopy-hackathon-1
+
+## Quantum Nexus — Competition presentation
+
+Authors:
+- Mohamed Othman Ayari (First Author)
+- Mohamed Othman Awsat Ayari
+- Ahmed Othman Ayari
+
+Supporting materials:
+- [Scientific report](docs/ChromaGuard_Technical_Summary.pdf)
+- [Presentation](docs/ChromaGuard_Presentation.pptx)
+- [Interactive digital twin](demo/index.html)
+- [Demo instructions](demo/README.md)
+
+The interactive digital twin is a synthetic demonstration.
+Its simulation metrics are separate from the official
+local benchmark results.
+
