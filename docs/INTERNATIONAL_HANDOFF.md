@@ -9,7 +9,8 @@
 3. [Latest exact terminal transcription](../results/v12_seed877477.txt): v0.12 vs v0.4 and v0.11 on identical seed.
 4. [Old illustrated two-page report](ChromaGuard_Illustrated_Technical_Report_v03.pdf), [original slide deck](ChromaGuard_Presentation.pptx): historical v0.3 material. Do not mislabel as v0.12.
 5. [Actual prototype source](../demo/index.html), [demo README](../demo/README.md), [original QA](../demo/tests/QA_RESULTS.md), [logo](../demo/assets/chromaguard-logo.svg), [team logo](../demo/assets/quantum-nexus-logo.svg).
-6. [v0.12 source](../releases/v0.12/filter.py), [model package](../releases/v0.12/ChromaGuard_v12_Adaptive_Illumination.zip).
+6. [Original local 114-second video](media/Quantum_Nexus_ChromaGuard_Local_114s.mp4) — reference material only; its data is historical v0.3, not a new international video. [Digital-twin screenshot](media/ChromaGuard_Web_POC_preview.png), [synthetic experiment screenshot](media/ChromaGuard_experiments_preview.png), [v0.3 measured evidence screenshot](media/ChromaGuard_evidence_preview.png).
+7. [v0.12 source](../releases/v0.12/filter.py), [model package](../releases/v0.12/ChromaGuard_v12_Adaptive_Illumination.zip).
 
 ## Problem narrative
 

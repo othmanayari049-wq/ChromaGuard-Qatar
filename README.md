@@ -20,6 +20,8 @@ Machine Learning for Microscopy Hackathon 3 (2026) / Hack the Microscope — AIS
 - [Established v0.3 package](ChromaGuard_learned_submission.zip)
 - [Original two-page technical report (v0.3)](docs/ChromaGuard_Technical_Summary.pdf), [illustrated version](docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf)
 - [Original presentation](docs/ChromaGuard_Presentation.pptx)
+- [Original 114-second Qatar pitch, historical v0.3](docs/media/Quantum_Nexus_ChromaGuard_Local_114s.mp4) — reference for the new international video, not the new export.
+- Prototype screenshots: [digital twin](docs/media/ChromaGuard_Web_POC_preview.png), [synthetic experiments](docs/media/ChromaGuard_experiments_preview.png), [historical measured evidence](docs/media/ChromaGuard_evidence_preview.png).
 - [Interactive digital twin / Research Studio](demo/index.html), [instructions](demo/README.md), [downloadable demo](demo/ChromaGuard_Quantum_Nexus_Web_POC.zip)
 - [ChromaGuard logo](demo/assets/chromaguard-logo.svg) and [Quantum Nexus logo](demo/assets/quantum-nexus-logo.svg)
 - [New-file SHA-256 manifest](RESULTS_UPDATE_MANIFEST_SHA256.json)

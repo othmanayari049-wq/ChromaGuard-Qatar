@@ -1,10 +1,10 @@
 {
-  "scope": "new/updated files only; manifest excludes itself",
+  "scope": "new/updated files from international handoff update; manifest excludes itself",
   "files": [
     {
       "path": "README.md",
-      "bytes": 6951,
-      "sha256": "b378e3571e19c251a95459f05e9c0c5cf1127f84b12dff2380331e050706f226"
+      "bytes": 7359,
+      "sha256": "e01d3b6b4b96f6f0ba3fc1de08826d77fed2064c653be3c4622dce47c02a224a"
     },
     {
       "path": "demo/ChromaGuard_Quantum_Nexus_Web_POC.zip",
@@ -18,8 +18,28 @@
     },
     {
       "path": "docs/INTERNATIONAL_HANDOFF.md",
-      "bytes": 5815,
-      "sha256": "2ddd3bc2ee5a63a493407d8c285b2846fd41ec780706f562834a405cdf6036eb"
+      "bytes": 6210,
+      "sha256": "2bfed5db954fa3d7c53a0f1d9df0b26b2032e2b869a666cec23f23bcbf1cbe93"
+    },
+    {
+      "path": "docs/media/ChromaGuard_Web_POC_preview.png",
+      "bytes": 656368,
+      "sha256": "bcbc1db8dd3c4935e2fc7cd1c57b73ac27659856ffb34cb6b4ed559f74243858"
+    },
+    {
+      "path": "docs/media/ChromaGuard_evidence_preview.png",
+      "bytes": 208060,
+      "sha256": "9e89b40e714ae1f1f2e9dce93e3e1351ad1a22bfb441ab8e374b12f877a64259"
+    },
+    {
+      "path": "docs/media/ChromaGuard_experiments_preview.png",
+      "bytes": 193561,
+      "sha256": "3cc17543da61aee507776a9811db032c39b8b3568bbc0001a9ec398973909269"
+    },
+    {
+      "path": "docs/media/Quantum_Nexus_ChromaGuard_Local_114s.mp4",
+      "bytes": 9683313,
+      "sha256": "07a82711f59072f13f4b82928a838cc52f97265b6ac523182172ec70fffc33c6"
     },
     {
       "path": "experiments/ChromaGuard_Prepare_Extra_Submissions.ps1",
