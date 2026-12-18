@@ -13,7 +13,7 @@
 **Machine Learning for Microscopy Hackathon 3 (2026)** · Hack the Microscope · AISCIA Qatar<br/>
 SDL Digital Twin / Camera Filter Challenge
 
-[**Method**](#how-it-works) · [**Results**](#results) · [**Live demo**](#interactive-digital-twin) · [**Quick start**](#quick-start) · [**Report (PDF)**](docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf) · [**Team**](#team)
+[**Method**](#how-it-works) · [**Results**](#results) · [**Live demo**](#interactive-digital-twin) · [**Quick start**](#quick-start) · [**International report (PDF)**](docs/ChromaGuard_International_Scientific_Report.pdf) · [**Team**](#team)
 
 </div>
 
@@ -262,7 +262,7 @@ ChromaGuard-Qatar/
 
 | Resource | Links |
 |---|---|
-| Technical report | [Illustrated two-page report (v0.3)](docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf) · [text version](docs/ChromaGuard_Technical_Summary.pdf) · [DOCX](docs/ChromaGuard_Technical_Summary.docx) |
+| Technical report | [**International scientific report (latest v0.12)**](docs/ChromaGuard_International_Scientific_Report.pdf) · [Illustrated two-page report (v0.3)](docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf) · [text version](docs/ChromaGuard_Technical_Summary.pdf) · [DOCX](docs/ChromaGuard_Technical_Summary.docx) |
 | Slides | [Presentation deck](docs/ChromaGuard_Presentation.pptx) |
 | Video | [114-second pitch](docs/media/Quantum_Nexus_ChromaGuard_Local_114s.mp4) (shows v0.3 results) |
 | Screenshots | [Digital twin](docs/media/ChromaGuard_Web_POC_preview.png) · [Synthetic experiments](docs/media/ChromaGuard_experiments_preview.png) · [Measured evidence](docs/media/ChromaGuard_evidence_preview.png) |

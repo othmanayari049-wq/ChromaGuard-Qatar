@@ -1,5 +1,5 @@
 {
-  "scope": "new/updated files from international handoff and README design update; manifest excludes itself",
+  "scope": "new/updated files from international handoff, README design and final report publication; manifest excludes itself",
   "files": [
     {
       "path": "demo/ChromaGuard_Quantum_Nexus_Web_POC.zip",
@@ -30,6 +30,11 @@
       "path": "docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf",
       "bytes": 318003,
       "sha256": "ee8a13f80e83ba92deff4daf0cc14108408888f9c69263af506a3f618e2c934c"
+    },
+    {
+      "path": "docs/ChromaGuard_International_Scientific_Report.pdf",
+      "bytes": 1596158,
+      "sha256": "dda28c8bc95b6255496a77ad8b47a2e4fc1acddf116661d190788c0706450b2a"
     },
     {
       "path": "docs/INTERNATIONAL_HANDOFF.md",
@@ -113,8 +118,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16511,
-      "sha256": "04bbab423ba00e208d8087abb907f95e1d047b32118b007d751f87c63d85a410"
+      "bytes": 16634,
+      "sha256": "d893d9fd3c0e9c744fa11bca939a76e90d23150d2033b088855fe2407b8ebddf"
     },
     {
       "path": "releases/v0.11/ChromaGuard_v11_Optical_Reflection.zip",
