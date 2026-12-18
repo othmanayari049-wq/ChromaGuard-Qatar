@@ -264,7 +264,7 @@ ChromaGuard-Qatar/
 |---|---|
 | Technical report | [**International scientific report (latest v0.12)**](docs/ChromaGuard_International_Scientific_Report.pdf) · [Illustrated two-page report (v0.3)](docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf) · [text version](docs/ChromaGuard_Technical_Summary.pdf) · [DOCX](docs/ChromaGuard_Technical_Summary.docx) |
 | Slides | [Presentation deck](docs/ChromaGuard_Presentation.pptx) |
-| Video | [114-second pitch](docs/media/Quantum_Nexus_ChromaGuard_Local_114s.mp4) (shows v0.3 results) |
+| Video | [**International scientific film (120 s, v0.12)**](docs/media/ChromaGuard_International_Scientific_Film.mp4) · [Direct playback](https://cdn.jsdelivr.net/gh/othmanayari049-wq/ChromaGuard-Qatar@main/docs/media/ChromaGuard_International_Scientific_Film.mp4) · [114-second local pitch](docs/media/Quantum_Nexus_ChromaGuard_Local_114s.mp4) (v0.3 results) |
 | Screenshots | [Digital twin](docs/media/ChromaGuard_Web_POC_preview.png) · [Synthetic experiments](docs/media/ChromaGuard_experiments_preview.png) · [Measured evidence](docs/media/ChromaGuard_evidence_preview.png) |
 | Reviewer guide | [International handoff and claim checklist](docs/INTERNATIONAL_HANDOFF.md) |
 | Earlier READMEs | [v0.1](README_v01.md) · [v0.2](README_v02.md) · [v0.3](README_v03.md) |
