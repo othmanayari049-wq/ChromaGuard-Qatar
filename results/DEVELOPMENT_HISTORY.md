@@ -17,6 +17,14 @@ This is a retrospective, transcript-derived record, not a newly executed benchma
 | v0.11 | Conservative optical reflection correction | Official evaluator hard 877477 returned same rounded metrics as v0.4 (7.21). Not a score improvement. |
 | v0.12 | Self-validating spatial illumination | Hard 877477 improved 7.21 → 7.01, 105% Kept, unchanged rounded Flags. One matched seed only; promising candidate. |
 
+## Detailed diagnostic tables
+
+- [v0.4–v0.5 colour-specific, per-dataset stability and reference spread](colour_diagnostics_v04_v05.csv) (17 rows).
+- [v0.10 group-dependent diagnostic and original drift](v10_group_diagnostics.csv) (18 rows).
+- [Channel saturation and clipping diagnostics](clipping_diagnostics.csv) (54 rows).
+
+All are transcribed from terminal messages; they are not independent reruns.
+
 ## v0.8 group-held-out training-only diagnostic
 
 These are the diagnostic values printed by the training script; not official aggregate scores.

@@ -143,13 +143,28 @@
     },
     {
       "path": "results/DEVELOPMENT_HISTORY.md",
-      "bytes": 5413,
-      "sha256": "15f7afb42729b9c8465c5be496c379b517e3bd5faada08cd9f19fe6760147e8a"
+      "bytes": 5821,
+      "sha256": "8742d3e7da255116a00121a76159d02ef00e92e114ee27a5ecef6b5c3c5f43af"
+    },
+    {
+      "path": "results/clipping_diagnostics.csv",
+      "bytes": 2972,
+      "sha256": "b09a41c243d693358d1ee7a71d6cefd8b9b0da7d952e74f7dd8e50605e9aeba3"
+    },
+    {
+      "path": "results/colour_diagnostics_v04_v05.csv",
+      "bytes": 2317,
+      "sha256": "0a6dc2a840f746b04bbb89dbbd83a2f98ddb115967fb715b9bc66a6fd7962c16"
     },
     {
       "path": "results/local_benchmarks_transcribed.csv",
       "bytes": 4776,
       "sha256": "32ceeb6704315964066a54a283759c7a13db3cab255ebd614a70e3f519e5ed8c"
+    },
+    {
+      "path": "results/v10_group_diagnostics.csv",
+      "bytes": 1592,
+      "sha256": "4301693f795efb2dfc4c5616e74aa18ea04ebd136d0d1ac306099e57acb76cd2"
     },
     {
       "path": "results/v12_seed877477.txt",
