@@ -1,106 +1,93 @@
-﻿# ChromaGuard
+# ChromaGuard — Quantum Nexus
 
-## Hack the Microscope 2026 — Qatar / AISCIA
+**Physics-guided colour correction and intelligent anomaly detection for self-driving laboratories**
 
-Physics-guided colour correction and machine learning
-anomaly detection for autonomous laboratories.
+Machine Learning for Microscopy Hackathon 3 (2026) / Hack the Microscope — AISCIA Qatar, SDL Digital Twin / Camera Filter Challenge. Developed in Qatar.
 
-### Architecture
+**Team / authors (in author order):**
+- Mohamed Othman Ayari — first author, Computer Engineering
+- Mohamed Othman Awsat Ayari — Computer Science
+- Ahmed Othman Ayari — Science
 
-- Plate-reference RGB colour normalization
-- Visual anomaly feature extraction
-- Extra Trees classifier with 96 estimators
-- Group-disjoint cross-validation
-- Standalone NumPy/OpenCV inference
-- Hash-verified model and submission packaging
+## Start here
 
-### Local experimental results
+- [Latest technical handoff for Claude and reviewers](docs/INTERNATIONAL_HANDOFF.md) — start here before writing a report, video or submission.
+- [Complete development record and limitations](results/DEVELOPMENT_HISTORY.md)
+- [Comparable benchmark results (CSV)](results/local_benchmarks_transcribed.csv)
+- [Latest same-seed evaluation (exact terminal transcription)](results/v12_seed877477.txt)
+- [Latest v0.12 filter package](releases/v0.12/ChromaGuard_v12_Adaptive_Illumination.zip), [readable source](releases/v0.12/filter.py)
+- [Conservative v0.4 package](releases/v0.4/ChromaGuard_v04_robust_global_submission.zip)
+- [Established v0.3 package](ChromaGuard_learned_submission.zip)
+- [Original two-page technical report (v0.3)](docs/ChromaGuard_Technical_Summary.pdf), [illustrated version](docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf)
+- [Original presentation](docs/ChromaGuard_Presentation.pptx)
+- [Interactive digital twin / Research Studio](demo/index.html), [instructions](demo/README.md), [downloadable demo](demo/ChromaGuard_Quantum_Nexus_Web_POC.zip)
+- [ChromaGuard logo](demo/assets/chromaguard-logo.svg) and [Quantum Nexus logo](demo/assets/quantum-nexus-logo.svg)
+- [New-file SHA-256 manifest](RESULTS_UPDATE_MANIFEST_SHA256.json)
 
-Hard evaluation, seed 17, 435 public photographs:
+## Problem and approach
 
-| Candidate | Score | Anomaly F1 |
-|---|---:|---:|
-| Official starter | 6.848 | 0.000 |
-| ChromaGuard v0.1 | 6.073 | 0.572 |
-| ChromaGuard v0.2 hybrid | 5.704 | 0.572 |
-| ChromaGuard v0.2 conservative | 5.502 | 0.673 |
-| ChromaGuard v0.3 learned | 4.860 | 0.994 |
+In a self-driving paint-mixing laboratory, a camera may report different colours for the same liquid because illumination changes, spatial reflections and camera response distort the observation. Obstructions and glare make some wells untrustworthy. Real pigment settling and genuine recipe differences must be retained.
 
-Relative score improvement: 29.03%.
+The filter accepts one RGB photograph, 24-well geometry and the known white plastic reference. It returns a corrected RGB image and names unreliable wells.
 
-### Training
+- v0.3: starter-based global colour normalization plus a learned detector (33 absolute and 33 relative appearance features; 96 Extra Trees; probability threshold 0.625).
+- v0.4: robust global reference calibration from bare plastic, keeping the detector unchanged.
+- v0.12: spatial illumination correction conditional on leave-one-reference-out internal prediction checks. Falls back to v0.4 if the spatial field lacks sufficient evidence. Uses only the current image and provided geometry/reference; does not read recipes or target well colours. Detector unchanged.
+- Deployment: CPU-only NumPy/OpenCV inference; scikit-learn needed for training, not inference.
 
-- Original photographs: 435
-- Well examples: 31,320
-- Positive examples: 1,333
-- Hard group-disjoint OOF F1: 0.97923
-- Hard OOF precision: 0.99221
-- Hard OOF recall: 0.96659
-- Plain OOF F1: 0.17391
+## Verified local development results
 
-### Reproduction
+**Lower score is better. Comparisons must use the same seed and mode.**
 
-Clone the official challenge repository into upstream/.
-Check out the exact commit recorded in PROVENANCE.txt.
+| Comparison (435 public photos) | Method | Score | Anomaly F1 |
+|---|---|---:|---:|
+| Hard seed 17 | Official starter | 6.848 | 0.000 |
+| Hard seed 17 | v0.3 learned | 4.860 | 0.99373 |
+| Hard seed 877477 | v0.4 robust global | 7.21 | 1.00 (rounded) |
+| Hard seed 877477 | v0.11 optical reflection | 7.21 | 1.00 (rounded) |
+| Hard seed 877477 | v0.12 adaptive illumination | 7.01 | 1.00 (rounded) |
 
-    git clone https://github.com/souhilsid/SDL-Filter-Challenge.git upstream
-    python -m pip install -r upstream/requirements.txt
-    python -m pip install opencv-python-headless scikit-learn
+v0.3 relative reduction vs starter: (6.848 − 4.860) / 6.848 = 29.03% (rounded). This gain comes from anomaly detection; baseline colour metrics were unchanged.
 
-Train:
+v0.12 relative reduction vs v0.4 on seed 877477: (7.21 − 7.01) / 7.21 = 2.77% (rounded). Both colour Match (4.98 → 4.82 ΔE00) and Stable (4.44 → 4.36 ΔE00) improved. Kept remained 105%, and anomaly F1 remained 1.00 at the evaluator's two-decimal reporting precision. Slowest photo: 4.27 s → 1.18 s on the participant's machine (not a controlled speed study). There were 641 planted anomalous wells. v0.12 has only one reported matched hard seed; do not claim universal superiority or a hidden leaderboard result.
 
-    python train_detector_v03.py --upstream upstream --seeds 31 47 --workers 2
+The official score is Match + Stable/2 + 20 × max(0, 0.85 − Kept) + 2 × (1 − Flags), with Kept and Flags expressed as fractions.
 
-Evaluate:
+## Training evidence
 
-    python benchmark_v03.py --mode hard --seeds 17 --candidates learned --out reproduction.json
+- 435 underlying photographs in six groups.
+- 31,320 well examples; 1,333 positives.
+- Training augmentation seeds 31 and 47; three-fold group-disjoint cross-validation.
+- Hard group-disjoint out-of-fold F1 0.9792307692, precision 0.9922057677, recall 0.9665907365.
+- Plain OOF F1 only 0.1739130435; generalization to real anomalies is not established.
+- The exported model's SHA-256 remains 4085fe3296cadd554d02ac83e64985e526f1b6dbaeb55ed62ae9a34638932f43 across the available v0.4, v0.11 and v0.12 ZIPs.
 
-Validate:
+## Reproduce
 
-    python benchmark_v03.py --mode both --seeds 101 211 --candidates starter conservative learned --out validation_v03.json --resume
+From this repository root, clone the official challenge kit and use the recorded upstream commit in PROVENANCE.txt:
 
-Package:
+```bash
+git clone https://github.com/souhilsid/SDL-Filter-Challenge.git upstream
+python -m pip install -r upstream/requirements.txt
+python -m pip install opencv-python-headless scikit-learn
+python train_detector_v03.py --upstream upstream --seeds 31 47 --workers 2
+python benchmark_v03.py --mode hard --seeds 17 --candidates learned --out reproduction.json
+```
 
-    python pack_v03.py learned --results results_v03.json
+To run the exact v0.4/v0.12 comparison with upstream's official evaluator:
 
-### Scientific limitations
+```bash
+cd upstream
+python evaluate.py ../releases/v0.4/ChromaGuard_v04_robust_global_submission.zip --hard --seed 877477
+python evaluate.py ../releases/v0.12/ChromaGuard_v12_Adaptive_Illumination.zip --hard --seed 877477
+```
 
-The reported scores are local development measurements,
-not hidden leaderboard or live robot results.
+The public dataset is obtained from upstream, not redistributed here. Inference requires the ZIP's filter.py and detector_v03.npz at its root. Historical root-level scripts and v0.3 ZIP are preserved unchanged; v0.4–v0.12 are archived in experiments/ and releases/. Do not run training if you only need to reproduce the frozen release.
 
-Independent augmentation seeds still reuse the same
-underlying public photographs. Group-disjoint OOF
-threshold selection is a development diagnostic.
+## Scientific limitations and attribution
 
-Generalization to new real-world laboratory images remains
-unverified. Plain-image anomaly detection needs improvement.
+All results here are development measurements on public photographs, or explicitly identified synthetic tests. Augmentation seeds reuse the underlying photographs. The official held-back leaderboard and live physical robot ranking are separate. Neither final rank nor real-world calibration performance is established by these experiments. The website is an interactive simulated demonstration, not a validated live microscope/lab deployment.
 
-### Attribution
+Original data, baseline normalization and official scorer: [SDL Filter Challenge](https://github.com/souhilsid/SDL-Filter-Challenge). [AISCIA problem and rules](https://challenge.aiscia.com/microscopy-hackathon-1). [International hackathon submission instructions](https://kaliningroup.github.io/mic_hackathon_3/submissions/).
 
-Official dataset, evaluator and starter colour correction:
-https://github.com/souhilsid/SDL-Filter-Challenge
-
-The official dataset and upstream repository are not
-redistributed in this repository.
-
-### Competition
-
-https://challenge.aiscia.com/microscopy-hackathon-1
-
-## Quantum Nexus — Competition presentation
-
-Authors:
-- Mohamed Othman Ayari (First Author)
-- Mohamed Othman Awsat Ayari
-- Ahmed Othman Ayari
-
-Supporting materials:
-- [Scientific report](docs/ChromaGuard_Technical_Summary.pdf)
-- [Presentation](docs/ChromaGuard_Presentation.pptx)
-- [Interactive digital twin](demo/index.html)
-- [Demo instructions](demo/README.md)
-
-The interactive digital twin is a synthetic demonstration.
-Its simulation metrics are separate from the official
-local benchmark results.
-
+The original v0.3 PDF and slide deck describe the historical v0.3 results; consult the latest handoff for new v0.12 evidence. No invented results, hidden-data access, recipe lookup, or unsupported claim of first place.

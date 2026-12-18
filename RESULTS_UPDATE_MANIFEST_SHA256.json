@@ -1,0 +1,140 @@
+{
+  "scope": "new/updated files only; manifest excludes itself",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6951,
+      "sha256": "b378e3571e19c251a95459f05e9c0c5cf1127f84b12dff2380331e050706f226"
+    },
+    {
+      "path": "demo/ChromaGuard_Quantum_Nexus_Web_POC.zip",
+      "bytes": 30893,
+      "sha256": "35bdf8501527121fe9e0d5fafb4e23a6b1967ca96b97102749cce0e5fa180c11"
+    },
+    {
+      "path": "docs/ChromaGuard_Illustrated_Technical_Report_v03.pdf",
+      "bytes": 318003,
+      "sha256": "ee8a13f80e83ba92deff4daf0cc14108408888f9c69263af506a3f618e2c934c"
+    },
+    {
+      "path": "docs/INTERNATIONAL_HANDOFF.md",
+      "bytes": 5815,
+      "sha256": "2ddd3bc2ee5a63a493407d8c285b2846fd41ec780706f562834a405cdf6036eb"
+    },
+    {
+      "path": "experiments/ChromaGuard_Prepare_Extra_Submissions.ps1",
+      "bytes": 1510,
+      "sha256": "e242465976e3f5e8241b6e2e95c38023fc0915b7532cd66d2259063e9ad323eb"
+    },
+    {
+      "path": "experiments/ChromaGuard_v04.py",
+      "bytes": 9441,
+      "sha256": "f9df62b220f161d6924ae107d90d754c2632280ad0a47aed24360e710e825178"
+    },
+    {
+      "path": "experiments/ChromaGuard_v05.py",
+      "bytes": 7984,
+      "sha256": "1a561d117751f009046d7473b3cc2f3896012f5f946819aad440bce3f873d437"
+    },
+    {
+      "path": "experiments/ChromaGuard_v06.py",
+      "bytes": 7800,
+      "sha256": "209ab3f3580a5d660253521d593cacc898c0fc059c8805fd6d6cd81666bdc659"
+    },
+    {
+      "path": "experiments/ChromaGuard_v07.py",
+      "bytes": 8200,
+      "sha256": "9c99f3f3910970320a24f64db251968a219c8d10fc705c3eb2cca6435b8fa6ae"
+    },
+    {
+      "path": "experiments/ChromaGuard_v08.py",
+      "bytes": 10744,
+      "sha256": "379223869bf75a699f37ba7c2f075645ab0c943600793510c089181eda3f60dc"
+    },
+    {
+      "path": "experiments/ChromaGuard_v10.py",
+      "bytes": 13074,
+      "sha256": "6d9f55f025b0f5afb76a6e8ad992912aec6f6ed4fa0f78744c167bc497ce8065"
+    },
+    {
+      "path": "experiments/v0.9/ChromaGuard_v09_Calibration_Kit.zip",
+      "bytes": 4862,
+      "sha256": "0ec679885ccfd2dbf03d9f5ef26e727e836de16425de733e08ff80a2e79fe784"
+    },
+    {
+      "path": "experiments/v0.9/README.md",
+      "bytes": 3840,
+      "sha256": "46034af4536a09f89ea4f25efa63fd17428a8ef8b8328e941285e29ac35ccbc2"
+    },
+    {
+      "path": "experiments/v0.9/calibrate_v09.py",
+      "bytes": 5951,
+      "sha256": "0dbd8f155393815f624d4e344d0720d1fe966870912206707d6fe4cb0a299764"
+    },
+    {
+      "path": "experiments/v0.9/measurements.csv",
+      "bytes": 107,
+      "sha256": "8cc96425aa34460b297a9dd69c57eb224eac8538849fb28e52b628c0013b5b73"
+    },
+    {
+      "path": "releases/v0.11/ChromaGuard_v11_Optical_Reflection.zip",
+      "bytes": 144089,
+      "sha256": "7ccea662edaf6ff70ae0686070d66fb938b8a67519e1314b8cf4444c589c373e"
+    },
+    {
+      "path": "releases/v0.11/detector_v03.npz",
+      "bytes": 138729,
+      "sha256": "4085fe3296cadd554d02ac83e64985e526f1b6dbaeb55ed62ae9a34638932f43"
+    },
+    {
+      "path": "releases/v0.11/filter.py",
+      "bytes": 17629,
+      "sha256": "b9946f648e7a4c2ee67f87eb0df0fd9faf4f77241927debb86ba854e9ddf31fc"
+    },
+    {
+      "path": "releases/v0.12/ChromaGuard_v12_Adaptive_Illumination.zip",
+      "bytes": 143825,
+      "sha256": "3722d5da9a20296133eeea7eeda94c0ecd78b6613076f312258e23534fa5f3db"
+    },
+    {
+      "path": "releases/v0.12/detector_v03.npz",
+      "bytes": 138729,
+      "sha256": "4085fe3296cadd554d02ac83e64985e526f1b6dbaeb55ed62ae9a34638932f43"
+    },
+    {
+      "path": "releases/v0.12/filter.py",
+      "bytes": 17377,
+      "sha256": "087c9e8dfee1d4b666c2864ad527a381f4b002dae7ad0b7e4f080b81b9f34cdf"
+    },
+    {
+      "path": "releases/v0.4/ChromaGuard_v04_robust_global_submission.zip",
+      "bytes": 142927,
+      "sha256": "04012fcf42146ad2bfbf3b589d856586432aa9feaf7351b4934e963cd7ecb50c"
+    },
+    {
+      "path": "releases/v0.4/detector_v03.npz",
+      "bytes": 138729,
+      "sha256": "4085fe3296cadd554d02ac83e64985e526f1b6dbaeb55ed62ae9a34638932f43"
+    },
+    {
+      "path": "releases/v0.4/filter.py",
+      "bytes": 14035,
+      "sha256": "d6a4656a4a2a882402e62510ddfd97f541dcbeab4d62ae573ececfa1ff1155fc"
+    },
+    {
+      "path": "results/DEVELOPMENT_HISTORY.md",
+      "bytes": 5413,
+      "sha256": "15f7afb42729b9c8465c5be496c379b517e3bd5faada08cd9f19fe6760147e8a"
+    },
+    {
+      "path": "results/local_benchmarks_transcribed.csv",
+      "bytes": 4776,
+      "sha256": "32ceeb6704315964066a54a283759c7a13db3cab255ebd614a70e3f519e5ed8c"
+    },
+    {
+      "path": "results/v12_seed877477.txt",
+      "bytes": 1871,
+      "sha256": "4dfef0bf48a15fb74b3b6647d1103441cda61af2adc30a8c5fc9885b4edb5686"
+    }
+  ]
+}
